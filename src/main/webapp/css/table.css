@@ -1,0 +1,104 @@
+/* ===================== Common Table Plugin ===================== */
+.table-plugin table {
+    width: 100% !important;
+    border-collapse: collapse;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    color: #374151; /* Tailwind gray-700 */
+    border: 1px solid #d1d5db; /* Table outer border */
+}
+
+/* Table Header */
+.table-plugin table thead th {
+    background-color: #f3f4f6; /* Tailwind gray-100 */
+    color: #111827; /* Tailwind gray-900 */
+    font-weight: 600;
+    text-align: left;
+    padding: 0.75rem 1rem;
+    border-bottom: 2px solid #d1d5db;
+    border-right: 1px solid #d1d5db;
+}
+
+.table-plugin table thead th:last-child {
+    border-right: none;
+}
+
+/* Table Body */
+.table-plugin table tbody td {
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid #d1d5db;
+    border-right: 1px solid #d1d5db;
+}
+
+.table-plugin table tbody td:last-child {
+    border-right: none;
+}
+
+/* Hover effect */
+.table-plugin table tbody tr:hover {
+    background-color: #f9fafb; /* Tailwind gray-50 */
+}
+
+/* Action buttons */
+.table-plugin table .edit-leave-type i,
+.table-plugin table .delete-leave-type i {
+    transition: transform 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+}
+
+.table-plugin table .edit-leave-type i:hover {
+    color: #2563eb; /* Tailwind blue-600 */
+    transform: scale(1.1);
+}
+
+.table-plugin table .delete-leave-type i:hover {
+    color: #dc2626; /* Tailwind red-600 */
+    transform: scale(1.1);
+}
+
+/* ===================== Pagination & Info ===================== */
+.table-plugin .dataTables_wrapper .dataTables_paginate .paginate_button {
+    background-color: #f3f4f6 !important; /* Tailwind gray-100 */
+    color: #374151 !important;
+    border-radius: 0.375rem;
+    padding: 0.25rem 0.5rem;
+    margin: 0 0.15rem;
+    border: 1px solid #d1d5db !important;
+    transition: background 0.2s ease;
+}
+
+.table-plugin .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background-color: #e5e7eb !important;
+    color: #111827 !important;
+}
+
+/* ===================== Search Box ===================== */
+.table-plugin .dataTables_wrapper .dataTables_filter input {
+    padding: 0.375rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    outline: none;
+    width: 100%;
+    max-width: 250px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.table-plugin .dataTables_wrapper .dataTables_filter input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* ===================== Length Dropdown ===================== */
+.table-plugin .dataTables_wrapper .dataTables_length select {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    outline: none;
+    background-color: #fff;
+}
+
+/* ===================== Responsive Scroll ===================== */
+.table-plugin .dataTables_wrapper .dataTables_scroll {
+    overflow-x: auto;
+    border-radius: 0.5rem;
+}

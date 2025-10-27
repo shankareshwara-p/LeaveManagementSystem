@@ -1,0 +1,95 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+
+
+    <script src="../plugin/jquery-3.7.1.min.js"></script>
+    <script src="../js/employeeDashboard.js"></script>
+
+
+
+    <link rel="stylesheet" href="../plugin/fullCalender/css/fullcalendar.min.css" />
+    <link rel="stylesheet" href="../plugin/fullCalender/css/fullcalendar.print.min.css" media="print" />
+
+
+    <script src="../plugin/fullCalender/js/moment.min.js"></script>
+    <script src="../plugin/fullCalender/js/fullcalendar.min.js"></script>
+
+</head>
+
+<body>
+    <div class="page-container">
+
+
+
+        <div class="stats grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 p-4  rounded-xl">
+            <div
+                class="stat-box bg-white border border-gray-200 rounded-xl shadow-sm p-4 text-center hover:shadow-md transition">
+                <span id="employeeCount" class="text-3xl font-semibold text-gray-800">0</span>
+                <p class="text-sm text-gray-500 mt-1">Leave Balance</p>
+            </div>
+            <div
+                class="stat-box bg-white border border-gray-200 rounded-xl shadow-sm p-4 text-center hover:shadow-md transition">
+                <span id="totalRequests" class="text-3xl font-semibold text-gray-800">0</span>
+                <p class="text-sm text-gray-500 mt-1">Total Leave Requests</p>
+            </div>
+            <div
+                class="stat-box bg-white border border-gray-200 rounded-xl shadow-sm p-4 text-center hover:shadow-md transition">
+                <span id="pendingRequests" class="text-3xl font-semibold text-gray-800">0</span>
+                <p class="text-sm text-gray-500 mt-1">Pending Leave</p>
+            </div>
+            <div
+                class="stat-box bg-white border border-gray-200 rounded-xl shadow-sm p-4 text-center hover:shadow-md transition">
+                <span id="approvedRequests" class="text-3xl font-semibold text-gray-800">0</span>
+                <p class="text-sm text-gray-500 mt-1">Approved Leave</p>
+            </div>
+            <div
+                class="stat-box bg-white border border-gray-200 rounded-xl shadow-sm p-4 text-center hover:shadow-md transition">
+                <span id="rejectedRequests" class="text-3xl font-semibold text-gray-800">0</span>
+                <p class="text-sm text-gray-500 mt-1">Rejected Leave</p>
+            </div>
+        </div>
+
+        <div>
+            <div>
+                <div class="filter">
+                    <div class="flex flex-wrap gap-3 p-4">
+                        <label
+                            class="flex items-center space-x-2 bg-white border border-gray-200 px-3 py-2 rounded-lg shadow-sm hover:shadow-md transition">
+                            <input type="checkbox" id="pending" value="pending" class="filterStatus">
+                            <span class="text-gray-700 font-medium">Pending</span>
+                        </label>
+
+                        <label
+                            class="flex items-center space-x-2 bg-white border border-gray-200 px-3 py-2 rounded-lg shadow-sm hover:shadow-md transition">
+                            <input type="checkbox" id="approved" value="approved" class="filterStatus">
+                            <span class="text-gray-700 font-medium">Approved</span>
+                        </label>
+
+                        <label
+                            class="flex items-center space-x-2 bg-white border border-gray-200 px-3 py-2 rounded-lg shadow-sm hover:shadow-md transition">
+                            <input type="checkbox" id="rejected" value="rejected" class="filterStatus">
+                            <span class="text-gray-700 font-medium">Rejected</span>
+                        </label>
+                    </div>
+                </div>
+
+                
+                    <div class="monthly" id="mycalendar"></div>
+                
+
+            </div>
+        </div>
+
+
+
+    </div>
+    </div>
+
+</body>
+
+</html>
